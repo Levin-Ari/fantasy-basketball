@@ -14,10 +14,24 @@
     "daily_points":52.0
   },
   {
+    "name":"Mia Pauldo",
+    "team":"Rutgers",
+    "fantasy_points":440,
+    "past_points":402.0,
+    "daily_points":38.0
+  },
+  {
     "name":"Addy Nyemchek",
     "team":"Indiana",
     "fantasy_points":251,
     "past_points":213.0,
+    "daily_points":38.0
+  },
+  {
+    "name":"Petra Bozan",
+    "team":"Penn State",
+    "fantasy_points":159,
+    "past_points":121.0,
     "daily_points":38.0
   },
   {
@@ -26,6 +40,13 @@
     "fantasy_points":153,
     "past_points":116.0,
     "daily_points":37.0
+  },
+  {
+    "name":"Zachara Perkins",
+    "team":"Rutgers",
+    "fantasy_points":272,
+    "past_points":238.0,
+    "daily_points":34.0
   },
   {
     "name":"Katie Fiso",
@@ -42,17 +63,17 @@
     "daily_points":32.0
   },
   {
-    "name":"Malia Samuels",
-    "team":"Indiana",
-    "fantasy_points":217,
-    "past_points":190.0,
-    "daily_points":27.0
-  },
-  {
     "name":"Kennedy Cambridge",
     "team":"Ohio State",
     "fantasy_points":197,
     "past_points":170.0,
+    "daily_points":27.0
+  },
+  {
+    "name":"Malia Samuels",
+    "team":"Indiana",
+    "fantasy_points":217,
+    "past_points":190.0,
     "daily_points":27.0
   },
   {
@@ -70,11 +91,25 @@
     "daily_points":26.0
   },
   {
+    "name":"Jaylah Lampley",
+    "team":"Rutgers",
+    "fantasy_points":194,
+    "past_points":170.0,
+    "daily_points":24.0
+  },
+  {
     "name":"Ava Watson",
     "team":"Ohio State",
     "fantasy_points":171,
     "past_points":147.0,
     "daily_points":24.0
+  },
+  {
+    "name":"Tara Daye",
+    "team":"Rutgers",
+    "fantasy_points":205,
+    "past_points":182.0,
+    "daily_points":23.0
   },
   {
     "name":"Jessica Petrie",
@@ -91,11 +126,11 @@
     "daily_points":22.0
   },
   {
-    "name":"Ari Long",
-    "team":"Oregon",
-    "fantasy_points":245,
-    "past_points":224.0,
-    "daily_points":21.0
+    "name":"Enjulina Gonzalez",
+    "team":"Penn State",
+    "fantasy_points":189,
+    "past_points":167.0,
+    "daily_points":22.0
   },
   {
     "name":"Oluchi Okananwa",
@@ -105,17 +140,24 @@
     "daily_points":21.0
   },
   {
-    "name":"Trinity Jones",
-    "team":"Maryland",
-    "fantasy_points":142,
-    "past_points":121.0,
-    "daily_points":21.0
-  },
-  {
     "name":"Mallory Heyer",
     "team":"Oregon",
     "fantasy_points":203,
     "past_points":182.0,
+    "daily_points":21.0
+  },
+  {
+    "name":"Ari Long",
+    "team":"Oregon",
+    "fantasy_points":245,
+    "past_points":224.0,
+    "daily_points":21.0
+  },
+  {
+    "name":"Trinity Jones",
+    "team":"Maryland",
+    "fantasy_points":142,
+    "past_points":121.0,
     "daily_points":21.0
   },
   {
@@ -131,6 +173,13 @@
     "fantasy_points":193,
     "past_points":173.0,
     "daily_points":20.0
+  },
+  {
+    "name":"Zennia Thomas",
+    "team":"Rutgers",
+    "fantasy_points":188,
+    "past_points":169.0,
+    "daily_points":19.0
   },
   {
     "name":"Bri McDaniel",
@@ -161,11 +210,18 @@
     "daily_points":13.0
   },
   {
-    "name":"Brooklynn Haywood",
-    "team":"Oregon",
-    "fantasy_points":153,
-    "past_points":142.0,
-    "daily_points":11.0
+    "name":"Ava Black",
+    "team":"Penn State",
+    "fantasy_points":123,
+    "past_points":111.0,
+    "daily_points":12.0
+  },
+  {
+    "name":"Cristen Carter",
+    "team":"Penn State",
+    "fantasy_points":104,
+    "past_points":92.0,
+    "daily_points":12.0
   },
   {
     "name":"Alisa Williams",
@@ -175,11 +231,46 @@
     "daily_points":11.0
   },
   {
+    "name":"Brooklynn Haywood",
+    "team":"Oregon",
+    "fantasy_points":153,
+    "past_points":142.0,
+    "daily_points":11.0
+  },
+  {
+    "name":"Lauryn Swann",
+    "team":"Rutgers",
+    "fantasy_points":101,
+    "past_points":93.0,
+    "daily_points":8.0
+  },
+  {
     "name":"Kennedy Holman",
     "team":"Oregon",
     "fantasy_points":27,
     "past_points":19.0,
     "daily_points":8.0
+  },
+  {
+    "name":"TEAM",
+    "team":"Penn State",
+    "fantasy_points":41,
+    "past_points":34.0,
+    "daily_points":7.0
+  },
+  {
+    "name":"Kamrah Banks",
+    "team":"Penn State",
+    "fantasy_points":28,
+    "past_points":21.0,
+    "daily_points":7.0
+  },
+  {
+    "name":"Chikae Desdunes",
+    "team":"Rutgers",
+    "fantasy_points":51,
+    "past_points":45.0,
+    "daily_points":6.0
   },
   {
     "name":"Chloe Sotell",
@@ -189,10 +280,31 @@
     "daily_points":6.0
   },
   {
+    "name":"Savannah White",
+    "team":"Penn State",
+    "fantasy_points":112,
+    "past_points":107.0,
+    "daily_points":5.0
+  },
+  {
+    "name":"TEAM",
+    "team":"Oregon",
+    "fantasy_points":35,
+    "past_points":31.0,
+    "daily_points":4.0
+  },
+  {
     "name":"Adriana D\u00edaz",
     "team":"Ohio State",
     "fantasy_points":121,
     "past_points":117.0,
+    "daily_points":4.0
+  },
+  {
+    "name":"Mimi Thiero",
+    "team":"Maryland",
+    "fantasy_points":85,
+    "past_points":81.0,
     "daily_points":4.0
   },
   {
@@ -204,31 +316,24 @@
   },
   {
     "name":"TEAM",
+    "team":"Maryland",
+    "fantasy_points":25,
+    "past_points":21.0,
+    "daily_points":4.0
+  },
+  {
+    "name":"TEAM",
     "team":"Ohio State",
     "fantasy_points":28,
     "past_points":24.0,
     "daily_points":4.0
   },
   {
-    "name":"TEAM",
-    "team":"Oregon",
-    "fantasy_points":35,
-    "past_points":31.0,
-    "daily_points":4.0
-  },
-  {
-    "name":"Mimi Thiero",
-    "team":"Maryland",
-    "fantasy_points":85,
-    "past_points":81.0,
-    "daily_points":4.0
-  },
-  {
-    "name":"TEAM",
-    "team":"Maryland",
-    "fantasy_points":25,
-    "past_points":21.0,
-    "daily_points":4.0
+    "name":"Devyn Quigley",
+    "team":"Penn State",
+    "fantasy_points":157,
+    "past_points":154.0,
+    "daily_points":3.0
   },
   {
     "name":"Filippa Tilliander",
@@ -238,10 +343,10 @@
     "daily_points":3.0
   },
   {
-    "name":"Jordyn Jackson",
-    "team":"Maryland",
-    "fantasy_points":105,
-    "past_points":102.0,
+    "name":"TEAM",
+    "team":"Rutgers",
+    "fantasy_points":51,
+    "past_points":48.0,
     "daily_points":3.0
   },
   {
@@ -252,11 +357,18 @@
     "daily_points":3.0
   },
   {
-    "name":"TEAM",
-    "team":"Indiana",
-    "fantasy_points":32,
-    "past_points":30.0,
-    "daily_points":2.0
+    "name":"Jordyn Jackson",
+    "team":"Maryland",
+    "fantasy_points":105,
+    "past_points":102.0,
+    "daily_points":3.0
+  },
+  {
+    "name":"Mya Pauldo",
+    "team":"Rutgers",
+    "fantasy_points":116,
+    "past_points":113.0,
+    "daily_points":3.0
   },
   {
     "name":"Maya Makalusky",
@@ -273,11 +385,60 @@
     "daily_points":2.0
   },
   {
+    "name":"TEAM",
+    "team":"Indiana",
+    "fantasy_points":32,
+    "past_points":30.0,
+    "daily_points":2.0
+  },
+  {
     "name":"Ashlinn James",
     "team":"Indiana",
     "fantasy_points":43,
     "past_points":42.0,
     "daily_points":1.0
+  },
+  {
+    "name":"KK Bransford",
+    "team":"UCLA",
+    "fantasy_points":173,
+    "past_points":173.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Timea Gardiner",
+    "team":"UCLA",
+    "fantasy_points":171,
+    "past_points":171.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Kyndall Hunter",
+    "team":"Purdue",
+    "fantasy_points":180,
+    "past_points":180.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Donovyn Hunter",
+    "team":"UCLA",
+    "fantasy_points":179,
+    "past_points":179.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Addison Deal",
+    "team":"Wisconsin",
+    "fantasy_points":180,
+    "past_points":180.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Jelena Bulajic",
+    "team":"Purdue",
+    "fantasy_points":179,
+    "past_points":179.0,
+    "daily_points":0.0
   },
   {
     "name":"Dani Carnegie",
@@ -287,10 +448,17 @@
     "daily_points":0.0
   },
   {
-    "name":"Alicia Courthiau",
-    "team":"Wisconsin",
+    "name":"Dallas Loughridge",
+    "team":"Michigan",
     "fantasy_points":182,
     "past_points":182.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Natalie Potts",
+    "team":"Nebraska",
+    "fantasy_points":183,
+    "past_points":183.0,
     "daily_points":0.0
   },
   {
@@ -301,8 +469,260 @@
     "daily_points":0.0
   },
   {
-    "name":"Mara Braun",
+    "name":"Adaline Sheplee",
+    "team":"Wisconsin",
+    "fantasy_points":188,
+    "past_points":188.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Theryn Hallock",
+    "team":"Michigan State",
+    "fantasy_points":202,
+    "past_points":202.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Camdyn Nelson",
+    "team":"Northwestern",
+    "fantasy_points":196,
+    "past_points":196.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Alicia Courthiau",
+    "team":"Wisconsin",
+    "fantasy_points":182,
+    "past_points":182.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Avary Cain",
+    "team":"Oregon",
+    "fantasy_points":168,
+    "past_points":168.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Grace Grocholski",
     "team":"Minnesota",
+    "fantasy_points":207,
+    "past_points":207.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Te'Yala Delfosse",
+    "team":"Michigan",
+    "fantasy_points":214,
+    "past_points":214.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Ava Heiden",
+    "team":"Iowa",
+    "fantasy_points":197,
+    "past_points":197.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Gracie Merkle",
+    "team":"Minnesota",
+    "fantasy_points":165,
+    "past_points":165.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Chazadi Wright",
+    "team":"Iowa",
+    "fantasy_points":164,
+    "past_points":164.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Tayla Thomas",
+    "team":"Minnesota",
+    "fantasy_points":159,
+    "past_points":159.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Laci Steele",
+    "team":"Wisconsin",
+    "fantasy_points":145,
+    "past_points":145.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Kennedy Smith",
+    "team":"USC",
+    "fantasy_points":148,
+    "past_points":148.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Berry Wallace",
+    "team":"Illinois",
+    "fantasy_points":151,
+    "past_points":151.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Taylor Henderson",
+    "team":"Purdue",
+    "fantasy_points":159,
+    "past_points":159.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Addy Brown",
+    "team":"UCLA",
+    "fantasy_points":155,
+    "past_points":155.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"McKenna Woliczko",
+    "team":"Iowa",
+    "fantasy_points":159,
+    "past_points":159.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Tilda Trygger",
+    "team":"Washington",
+    "fantasy_points":168,
+    "past_points":168.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Kendall Dudley",
+    "team":"Michigan",
+    "fantasy_points":166,
+    "past_points":166.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Amiah Hargrove",
+    "team":"Nebraska",
+    "fantasy_points":166,
+    "past_points":166.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Bonnie Deas",
+    "team":"UCLA",
+    "fantasy_points":119,
+    "past_points":119.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Ashlyn Koupal",
+    "team":"Nebraska",
+    "fantasy_points":122,
+    "past_points":122.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Shay Bollin",
+    "team":"Wisconsin",
+    "fantasy_points":126,
+    "past_points":126.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Kathy-Emma Otto",
+    "team":"Michigan State",
+    "fantasy_points":147,
+    "past_points":147.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Lexi Blue",
+    "team":"Northwestern",
+    "fantasy_points":144,
+    "past_points":144.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Monique Bobongie",
+    "team":"Michigan State",
+    "fantasy_points":138,
+    "past_points":138.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Cearah Parchment",
+    "team":"Illinois",
+    "fantasy_points":138,
+    "past_points":138.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Amari Whiting",
+    "team":"Iowa",
+    "fantasy_points":131,
+    "past_points":131.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Journey Houston",
+    "team":"Iowa",
+    "fantasy_points":110,
+    "past_points":110.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Courtney Ogden",
+    "team":"Michigan",
+    "fantasy_points":109,
+    "past_points":109.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Averi Aaron",
+    "team":"Purdue",
+    "fantasy_points":107,
+    "past_points":107.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Devin Coppinger",
+    "team":"Washington",
+    "fantasy_points":108,
+    "past_points":108.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Tori Oehrlein",
+    "team":"Minnesota",
+    "fantasy_points":113,
+    "past_points":113.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Avery Gordon",
+    "team":"Purdue",
+    "fantasy_points":113,
+    "past_points":113.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Giselle Janowski",
+    "team":"Wisconsin",
+    "fantasy_points":112,
+    "past_points":112.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Syla Swords",
+    "team":"Michigan",
+    "fantasy_points":192,
+    "past_points":192.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Jazzy Davidson",
+    "team":"USC",
     "fantasy_points":214,
     "past_points":214.0,
     "daily_points":0.0
@@ -322,426 +742,6 @@
     "daily_points":0.0
   },
   {
-    "name":"Zachara Perkins",
-    "team":"Rutgers",
-    "fantasy_points":238,
-    "past_points":238.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Theryn Hallock",
-    "team":"Michigan State",
-    "fantasy_points":202,
-    "past_points":202.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Jazzy Davidson",
-    "team":"USC",
-    "fantasy_points":214,
-    "past_points":214.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Te'Yala Delfosse",
-    "team":"Michigan",
-    "fantasy_points":214,
-    "past_points":214.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Ava Heiden",
-    "team":"Iowa",
-    "fantasy_points":197,
-    "past_points":197.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Camdyn Nelson",
-    "team":"Northwestern",
-    "fantasy_points":196,
-    "past_points":196.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Syla Swords",
-    "team":"Michigan",
-    "fantasy_points":192,
-    "past_points":192.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Adaline Sheplee",
-    "team":"Wisconsin",
-    "fantasy_points":188,
-    "past_points":188.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Grace Grocholski",
-    "team":"Minnesota",
-    "fantasy_points":207,
-    "past_points":207.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Avary Cain",
-    "team":"Oregon",
-    "fantasy_points":168,
-    "past_points":168.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Tilda Trygger",
-    "team":"Washington",
-    "fantasy_points":168,
-    "past_points":168.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Zennia Thomas",
-    "team":"Rutgers",
-    "fantasy_points":169,
-    "past_points":169.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Jaylah Lampley",
-    "team":"Rutgers",
-    "fantasy_points":170,
-    "past_points":170.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Timea Gardiner",
-    "team":"UCLA",
-    "fantasy_points":171,
-    "past_points":171.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"KK Bransford",
-    "team":"UCLA",
-    "fantasy_points":173,
-    "past_points":173.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Jelena Bulajic",
-    "team":"Purdue",
-    "fantasy_points":179,
-    "past_points":179.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Donovyn Hunter",
-    "team":"UCLA",
-    "fantasy_points":179,
-    "past_points":179.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Tara Daye",
-    "team":"Rutgers",
-    "fantasy_points":182,
-    "past_points":182.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Addison Deal",
-    "team":"Wisconsin",
-    "fantasy_points":180,
-    "past_points":180.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Kyndall Hunter",
-    "team":"Purdue",
-    "fantasy_points":180,
-    "past_points":180.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Dallas Loughridge",
-    "team":"Michigan",
-    "fantasy_points":182,
-    "past_points":182.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Natalie Potts",
-    "team":"Nebraska",
-    "fantasy_points":183,
-    "past_points":183.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"McKenna Woliczko",
-    "team":"Iowa",
-    "fantasy_points":159,
-    "past_points":159.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Taylor Henderson",
-    "team":"Purdue",
-    "fantasy_points":159,
-    "past_points":159.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Enjulina Gonzalez",
-    "team":"Penn State",
-    "fantasy_points":167,
-    "past_points":167.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Kathy-Emma Otto",
-    "team":"Michigan State",
-    "fantasy_points":147,
-    "past_points":147.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Kennedy Smith",
-    "team":"USC",
-    "fantasy_points":148,
-    "past_points":148.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Berry Wallace",
-    "team":"Illinois",
-    "fantasy_points":151,
-    "past_points":151.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Addy Brown",
-    "team":"UCLA",
-    "fantasy_points":155,
-    "past_points":155.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Devyn Quigley",
-    "team":"Penn State",
-    "fantasy_points":154,
-    "past_points":154.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Tayla Thomas",
-    "team":"Minnesota",
-    "fantasy_points":159,
-    "past_points":159.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Laci Steele",
-    "team":"Wisconsin",
-    "fantasy_points":145,
-    "past_points":145.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Lexi Blue",
-    "team":"Northwestern",
-    "fantasy_points":144,
-    "past_points":144.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Amari Whiting",
-    "team":"Iowa",
-    "fantasy_points":131,
-    "past_points":131.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Monique Bobongie",
-    "team":"Michigan State",
-    "fantasy_points":138,
-    "past_points":138.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Cearah Parchment",
-    "team":"Illinois",
-    "fantasy_points":138,
-    "past_points":138.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Shay Bollin",
-    "team":"Wisconsin",
-    "fantasy_points":126,
-    "past_points":126.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Chazadi Wright",
-    "team":"Iowa",
-    "fantasy_points":164,
-    "past_points":164.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Amiah Hargrove",
-    "team":"Nebraska",
-    "fantasy_points":166,
-    "past_points":166.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Kendall Dudley",
-    "team":"Michigan",
-    "fantasy_points":166,
-    "past_points":166.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Gracie Merkle",
-    "team":"Minnesota",
-    "fantasy_points":165,
-    "past_points":165.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Sara Okeke",
-    "team":"USC",
-    "fantasy_points":114,
-    "past_points":114.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Bonnie Deas",
-    "team":"UCLA",
-    "fantasy_points":119,
-    "past_points":119.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Petra Bozan",
-    "team":"Penn State",
-    "fantasy_points":121,
-    "past_points":121.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Ashlyn Koupal",
-    "team":"Nebraska",
-    "fantasy_points":122,
-    "past_points":122.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Giselle Janowski",
-    "team":"Wisconsin",
-    "fantasy_points":112,
-    "past_points":112.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Ava Black",
-    "team":"Penn State",
-    "fantasy_points":111,
-    "past_points":111.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Mya Pauldo",
-    "team":"Rutgers",
-    "fantasy_points":113,
-    "past_points":113.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Tori Oehrlein",
-    "team":"Minnesota",
-    "fantasy_points":113,
-    "past_points":113.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Courtney Ogden",
-    "team":"Michigan",
-    "fantasy_points":109,
-    "past_points":109.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Devin Coppinger",
-    "team":"Washington",
-    "fantasy_points":108,
-    "past_points":108.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Averi Aaron",
-    "team":"Purdue",
-    "fantasy_points":107,
-    "past_points":107.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Savannah White",
-    "team":"Penn State",
-    "fantasy_points":107,
-    "past_points":107.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Leah Harmon",
-    "team":"Minnesota",
-    "fantasy_points":107,
-    "past_points":107.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Gretchen Dolan",
-    "team":"Illinois",
-    "fantasy_points":107,
-    "past_points":107.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Journey Houston",
-    "team":"Iowa",
-    "fantasy_points":110,
-    "past_points":110.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Avery Gordon",
-    "team":"Purdue",
-    "fantasy_points":113,
-    "past_points":113.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Amayah Garcia",
-    "team":"Washington",
-    "fantasy_points":106,
-    "past_points":106.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Aaliyah Guyton",
-    "team":"Illinois",
-    "fantasy_points":107,
-    "past_points":107.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Taylor Stremlow",
-    "team":"Iowa",
-    "fantasy_points":103,
-    "past_points":103.0,
-    "daily_points":0.0
-  },
-  {
     "name":"Casey Harter",
     "team":"Northwestern",
     "fantasy_points":228,
@@ -749,10 +749,10 @@
     "daily_points":0.0
   },
   {
-    "name":"Natalie Kussow",
+    "name":"Mara Braun",
     "team":"Minnesota",
-    "fantasy_points":233,
-    "past_points":233.0,
+    "fantasy_points":214,
+    "past_points":214.0,
     "daily_points":0.0
   },
   {
@@ -770,6 +770,13 @@
     "daily_points":0.0
   },
   {
+    "name":"Hannah Wickstrom",
+    "team":"Purdue",
+    "fantasy_points":244,
+    "past_points":244.0,
+    "daily_points":0.0
+  },
+  {
     "name":"Olivia Olson",
     "team":"Michigan",
     "fantasy_points":259,
@@ -777,24 +784,10 @@
     "daily_points":0.0
   },
   {
-    "name":"Kennedy Blair",
-    "team":"Michigan State",
-    "fantasy_points":265,
-    "past_points":265.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Lily Carmody",
-    "team":"Northwestern",
-    "fantasy_points":303,
-    "past_points":303.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"JuJu Watkins",
+    "name":"Saniyah Hall",
     "team":"USC",
-    "fantasy_points":339,
-    "past_points":339.0,
+    "fantasy_points":248,
+    "past_points":248.0,
     "daily_points":0.0
   },
   {
@@ -812,24 +805,31 @@
     "daily_points":0.0
   },
   {
-    "name":"Saniyah Hall",
+    "name":"Natalie Kussow",
+    "team":"Minnesota",
+    "fantasy_points":233,
+    "past_points":233.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"JuJu Watkins",
     "team":"USC",
-    "fantasy_points":248,
-    "past_points":248.0,
+    "fantasy_points":339,
+    "past_points":339.0,
     "daily_points":0.0
   },
   {
-    "name":"Hannah Wickstrom",
-    "team":"Purdue",
-    "fantasy_points":244,
-    "past_points":244.0,
+    "name":"Lily Carmody",
+    "team":"Northwestern",
+    "fantasy_points":303,
+    "past_points":303.0,
     "daily_points":0.0
   },
   {
-    "name":"Mia Pauldo",
-    "team":"Rutgers",
-    "fantasy_points":402,
-    "past_points":402.0,
+    "name":"Kennedy Blair",
+    "team":"Michigan State",
+    "fantasy_points":265,
+    "past_points":265.0,
     "daily_points":0.0
   },
   {
@@ -847,17 +847,10 @@
     "daily_points":0.0
   },
   {
-    "name":"Cristen Carter",
-    "team":"Penn State",
-    "fantasy_points":92,
-    "past_points":92.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Lauryn Swann",
-    "team":"Rutgers",
-    "fantasy_points":93,
-    "past_points":93.0,
+    "name":"Amy Terrian",
+    "team":"Michigan State",
+    "fantasy_points":94,
+    "past_points":94.0,
     "daily_points":0.0
   },
   {
@@ -868,20 +861,6 @@
     "daily_points":0.0
   },
   {
-    "name":"Amy Terrian",
-    "team":"Michigan State",
-    "fantasy_points":94,
-    "past_points":94.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Maddie Webber",
-    "team":"Illinois",
-    "fantasy_points":96,
-    "past_points":96.0,
-    "daily_points":0.0
-  },
-  {
     "name":"Rainey Welson",
     "team":"Maryland",
     "fantasy_points":99,
@@ -889,10 +868,10 @@
     "daily_points":0.0
   },
   {
-    "name":"Imani Lester",
-    "team":"Rutgers",
-    "fantasy_points":103,
-    "past_points":103.0,
+    "name":"Maddie Webber",
+    "team":"Illinois",
+    "fantasy_points":96,
+    "past_points":96.0,
     "daily_points":0.0
   },
   {
@@ -910,13 +889,6 @@
     "daily_points":0.0
   },
   {
-    "name":"Ashley Sofilkanich",
-    "team":"Michigan",
-    "fantasy_points":102,
-    "past_points":102.0,
-    "daily_points":0.0
-  },
-  {
     "name":"Allison Weidner",
     "team":"Nebraska",
     "fantasy_points":104,
@@ -924,24 +896,66 @@
     "daily_points":0.0
   },
   {
-    "name":"Sitaya Fagan",
-    "team":"USC",
-    "fantasy_points":80,
-    "past_points":80.0,
+    "name":"Ashley Sofilkanich",
+    "team":"Michigan",
+    "fantasy_points":102,
+    "past_points":102.0,
     "daily_points":0.0
   },
   {
-    "name":"Laura Williams",
-    "team":"USC",
-    "fantasy_points":82,
-    "past_points":82.0,
+    "name":"Taylor Stremlow",
+    "team":"Iowa",
+    "fantasy_points":103,
+    "past_points":103.0,
     "daily_points":0.0
   },
   {
-    "name":"Lilly Williams",
-    "team":"Michigan State",
-    "fantasy_points":86,
-    "past_points":86.0,
+    "name":"Imani Lester",
+    "team":"Rutgers",
+    "fantasy_points":103,
+    "past_points":103.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Leah Harmon",
+    "team":"Minnesota",
+    "fantasy_points":107,
+    "past_points":107.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Gretchen Dolan",
+    "team":"Illinois",
+    "fantasy_points":107,
+    "past_points":107.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Aaliyah Guyton",
+    "team":"Illinois",
+    "fantasy_points":107,
+    "past_points":107.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Amayah Garcia",
+    "team":"Washington",
+    "fantasy_points":106,
+    "past_points":106.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Sara Okeke",
+    "team":"USC",
+    "fantasy_points":114,
+    "past_points":114.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Kennadi Williams",
+    "team":"Nebraska",
+    "fantasy_points":69,
+    "past_points":69.0,
     "daily_points":0.0
   },
   {
@@ -959,20 +973,6 @@
     "daily_points":0.0
   },
   {
-    "name":"Emma Broliron",
-    "team":"Michigan State",
-    "fantasy_points":64,
-    "past_points":64.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Pania Davis",
-    "team":"USC",
-    "fantasy_points":64,
-    "past_points":64.0,
-    "daily_points":0.0
-  },
-  {
     "name":"Bryn Martin",
     "team":"Ohio State",
     "fantasy_points":64,
@@ -980,24 +980,24 @@
     "daily_points":0.0
   },
   {
-    "name":"Caia Rose",
-    "team":"Wisconsin",
+    "name":"Edessa Noyan",
+    "team":"Nebraska",
+    "fantasy_points":69,
+    "past_points":69.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Emma Broliron",
+    "team":"Michigan State",
     "fantasy_points":64,
     "past_points":64.0,
     "daily_points":0.0
   },
   {
-    "name":"Jocelyn Faison",
-    "team":"Iowa",
-    "fantasy_points":61,
-    "past_points":61.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Somto Okafor",
-    "team":"UCLA",
-    "fantasy_points":60,
-    "past_points":60.0,
+    "name":"Lilly Williams",
+    "team":"Michigan State",
+    "fantasy_points":86,
+    "past_points":86.0,
     "daily_points":0.0
   },
   {
@@ -1036,38 +1036,24 @@
     "daily_points":0.0
   },
   {
-    "name":"Kat Righeimer",
-    "team":"Northwestern",
-    "fantasy_points":71,
-    "past_points":71.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Maddi Stewart",
-    "team":"Nebraska",
-    "fantasy_points":85,
-    "past_points":85.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Nikki Kerstein",
+    "name":"Caia Rose",
     "team":"Wisconsin",
-    "fantasy_points":85,
-    "past_points":85.0,
+    "fantasy_points":64,
+    "past_points":64.0,
     "daily_points":0.0
   },
   {
-    "name":"TEAM",
-    "team":"Rutgers",
-    "fantasy_points":48,
-    "past_points":48.0,
+    "name":"Laura Williams",
+    "team":"USC",
+    "fantasy_points":82,
+    "past_points":82.0,
     "daily_points":0.0
   },
   {
-    "name":"Divine Bourrage",
-    "team":"Illinois",
-    "fantasy_points":49,
-    "past_points":49.0,
+    "name":"Sitaya Fagan",
+    "team":"USC",
+    "fantasy_points":80,
+    "past_points":80.0,
     "daily_points":0.0
   },
   {
@@ -1085,15 +1071,15 @@
     "daily_points":0.0
   },
   {
-    "name":"Xamiya Walton",
-    "team":"Northwestern",
+    "name":"Amanda Muse",
+    "team":"UCLA",
     "fantasy_points":54,
     "past_points":54.0,
     "daily_points":0.0
   },
   {
-    "name":"Amanda Muse",
-    "team":"UCLA",
+    "name":"Xamiya Walton",
+    "team":"Northwestern",
     "fantasy_points":54,
     "past_points":54.0,
     "daily_points":0.0
@@ -1113,15 +1099,29 @@
     "daily_points":0.0
   },
   {
-    "name":"Jessica Fields",
-    "team":"Michigan",
-    "fantasy_points":45,
-    "past_points":45.0,
+    "name":"Jocelyn Faison",
+    "team":"Iowa",
+    "fantasy_points":61,
+    "past_points":61.0,
     "daily_points":0.0
   },
   {
-    "name":"Chikae Desdunes",
-    "team":"Rutgers",
+    "name":"Somto Okafor",
+    "team":"UCLA",
+    "fantasy_points":60,
+    "past_points":60.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Pania Davis",
+    "team":"USC",
+    "fantasy_points":64,
+    "past_points":64.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Jessica Fields",
+    "team":"Michigan",
     "fantasy_points":45,
     "past_points":45.0,
     "daily_points":0.0
@@ -1134,10 +1134,10 @@
     "daily_points":0.0
   },
   {
-    "name":"Sara Sambolic",
-    "team":"Michigan State",
-    "fantasy_points":46,
-    "past_points":46.0,
+    "name":"TEAM",
+    "team":"Minnesota",
+    "fantasy_points":45,
+    "past_points":45.0,
     "daily_points":0.0
   },
   {
@@ -1148,20 +1148,6 @@
     "daily_points":0.0
   },
   {
-    "name":"TEAM",
-    "team":"Minnesota",
-    "fantasy_points":45,
-    "past_points":45.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"Maya Zilbershlag",
-    "team":"Purdue",
-    "fantasy_points":45,
-    "past_points":45.0,
-    "daily_points":0.0
-  },
-  {
     "name":"Dorja Zaja",
     "team":"Wisconsin",
     "fantasy_points":46,
@@ -1169,10 +1155,17 @@
     "daily_points":0.0
   },
   {
-    "name":"TEAM",
-    "team":"UCLA",
-    "fantasy_points":38,
-    "past_points":38.0,
+    "name":"Sara Sambolic",
+    "team":"Michigan State",
+    "fantasy_points":46,
+    "past_points":46.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Divine Bourrage",
+    "team":"Illinois",
+    "fantasy_points":49,
+    "past_points":49.0,
     "daily_points":0.0
   },
   {
@@ -1204,10 +1197,17 @@
     "daily_points":0.0
   },
   {
-    "name":"TEAM",
-    "team":"Northwestern",
-    "fantasy_points":34,
-    "past_points":34.0,
+    "name":"Maya Zilbershlag",
+    "team":"Purdue",
+    "fantasy_points":45,
+    "past_points":45.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"Devin Cosgriff",
+    "team":"Michigan",
+    "fantasy_points":36,
+    "past_points":36.0,
     "daily_points":0.0
   },
   {
@@ -1218,10 +1218,10 @@
     "daily_points":0.0
   },
   {
-    "name":"Devin Cosgriff",
-    "team":"Michigan",
-    "fantasy_points":36,
-    "past_points":36.0,
+    "name":"TEAM",
+    "team":"UCLA",
+    "fantasy_points":38,
+    "past_points":38.0,
     "daily_points":0.0
   },
   {
@@ -1240,7 +1240,7 @@
   },
   {
     "name":"TEAM",
-    "team":"Penn State",
+    "team":"Northwestern",
     "fantasy_points":34,
     "past_points":34.0,
     "daily_points":0.0
@@ -1260,24 +1260,24 @@
     "daily_points":0.0
   },
   {
-    "name":"Fope Ayo",
-    "team":"Michigan",
-    "fantasy_points":32,
-    "past_points":32.0,
+    "name":"Kat Righeimer",
+    "team":"Northwestern",
+    "fantasy_points":71,
+    "past_points":71.0,
     "daily_points":0.0
   },
   {
-    "name":"Edessa Noyan",
+    "name":"Maddi Stewart",
     "team":"Nebraska",
-    "fantasy_points":69,
-    "past_points":69.0,
+    "fantasy_points":85,
+    "past_points":85.0,
     "daily_points":0.0
   },
   {
-    "name":"Kennadi Williams",
-    "team":"Nebraska",
-    "fantasy_points":69,
-    "past_points":69.0,
+    "name":"Nikki Kerstein",
+    "team":"Wisconsin",
+    "fantasy_points":85,
+    "past_points":85.0,
     "daily_points":0.0
   },
   {
@@ -1295,10 +1295,10 @@
     "daily_points":0.0
   },
   {
-    "name":"TEAM",
-    "team":"Washington",
-    "fantasy_points":26,
-    "past_points":26.0,
+    "name":"Fope Ayo",
+    "team":"Michigan",
+    "fantasy_points":32,
+    "past_points":32.0,
     "daily_points":0.0
   },
   {
@@ -1306,6 +1306,13 @@
     "team":"Michigan State",
     "fantasy_points":27,
     "past_points":27.0,
+    "daily_points":0.0
+  },
+  {
+    "name":"TEAM",
+    "team":"Washington",
+    "fantasy_points":26,
+    "past_points":26.0,
     "daily_points":0.0
   },
   {
@@ -1331,13 +1338,6 @@
   },
   {
     "name":"TEAM",
-    "team":"Purdue",
-    "fantasy_points":23,
-    "past_points":23.0,
-    "daily_points":0.0
-  },
-  {
-    "name":"TEAM",
     "team":"Michigan State",
     "fantasy_points":23,
     "past_points":23.0,
@@ -1358,10 +1358,10 @@
     "daily_points":0.0
   },
   {
-    "name":"Kamrah Banks",
-    "team":"Penn State",
-    "fantasy_points":21,
-    "past_points":21.0,
+    "name":"TEAM",
+    "team":"Purdue",
+    "fantasy_points":23,
+    "past_points":23.0,
     "daily_points":0.0
   },
   {
