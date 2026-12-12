@@ -14,8 +14,9 @@ permissions:
 on:
   workflow_dispatch:
   schedule:
-    # GitHub cron is UTC; the data writer and website handle the Eastern-time day boundary.
-    - cron: '0 * * * *'
+    # Avoid the top of the hour, when GitHub may delay or drop scheduled events.
+    # The data writer still assigns output dates using Eastern time.
+    - cron: '17 * * * *'
 concurrency:
   group: daily-output-update
   cancel-in-progress: false
