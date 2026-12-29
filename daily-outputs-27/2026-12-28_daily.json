@@ -1,10 +1,10 @@
 [
   {
-    "name":"JuJu Watkins",
-    "team":"USC",
-    "fantasy_points":658,
-    "past_points":658,
-    "daily_points":0
+    "name":"Kennedy Cambridge",
+    "team":"Ohio State",
+    "fantasy_points":375,
+    "past_points":373,
+    "daily_points":2
   },
   {
     "name":"Mia Pauldo",
@@ -14,10 +14,10 @@
     "daily_points":0
   },
   {
-    "name":"Jaloni Cambridge",
-    "team":"Ohio State",
-    "fantasy_points":596,
-    "past_points":596,
+    "name":"JuJu Watkins",
+    "team":"USC",
+    "fantasy_points":658,
+    "past_points":658,
     "daily_points":0
   },
   {
@@ -42,6 +42,13 @@
     "daily_points":0
   },
   {
+    "name":"Jaloni Cambridge",
+    "team":"Ohio State",
+    "fantasy_points":596,
+    "past_points":596,
+    "daily_points":0
+  },
+  {
     "name":"Kennedy Blair",
     "team":"Michigan State",
     "fantasy_points":507,
@@ -56,13 +63,6 @@
     "daily_points":0
   },
   {
-    "name":"Addy Nyemchek",
-    "team":"Indiana",
-    "fantasy_points":460,
-    "past_points":460,
-    "daily_points":0
-  },
-  {
     "name":"Olivia Olson",
     "team":"Michigan",
     "fantasy_points":449,
@@ -70,10 +70,10 @@
     "daily_points":0
   },
   {
-    "name":"Hannah Wickstrom",
-    "team":"Purdue",
-    "fantasy_points":438,
-    "past_points":438,
+    "name":"Addy Nyemchek",
+    "team":"Indiana",
+    "fantasy_points":460,
+    "past_points":460,
     "daily_points":0
   },
   {
@@ -98,6 +98,13 @@
     "daily_points":0
   },
   {
+    "name":"Hannah Wickstrom",
+    "team":"Purdue",
+    "fantasy_points":438,
+    "past_points":438,
+    "daily_points":0
+  },
+  {
     "name":"Avery Howell",
     "team":"Washington",
     "fantasy_points":407,
@@ -112,17 +119,17 @@
     "daily_points":0
   },
   {
-    "name":"Sienna Betts",
-    "team":"UCLA",
-    "fantasy_points":400,
-    "past_points":400,
-    "daily_points":0
-  },
-  {
     "name":"Sayvia Sellers",
     "team":"Washington",
     "fantasy_points":395,
     "past_points":395,
+    "daily_points":0
+  },
+  {
+    "name":"Sienna Betts",
+    "team":"UCLA",
+    "fantasy_points":400,
+    "past_points":400,
     "daily_points":0
   },
   {
@@ -151,13 +158,6 @@
     "team":"Michigan",
     "fantasy_points":378,
     "past_points":378,
-    "daily_points":0
-  },
-  {
-    "name":"Kennedy Cambridge",
-    "team":"Ohio State",
-    "fantasy_points":373,
-    "past_points":373,
     "daily_points":0
   },
   {
